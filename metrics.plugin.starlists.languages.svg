@@ -23,7 +23,7 @@
                                 </svg>
                                 Framework&amp;Language
                             </h2>
-                            <div class="count">162 repositories</div>
+                            <div class="count">163 repositories</div>
                             <div class="description">框架与语言</div>
                             <div class="languages">
                                 <div class="row">
@@ -32,16 +32,16 @@
                                             <rect x="0" y="0" width="420" height="8" fill="white" rx="5"/>
                                         </mask>
                                         <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                                        <rect mask="url(#languages-bar)" x="0" y="0" width="124.0268456375839" height="8" fill="#b07219"/>
-                                        <rect mask="url(#languages-bar)" x="124.0268456375839" y="0" width="62.01342281879195" height="8" fill="#3572a5"/>
-                                        <rect mask="url(#languages-bar)" x="186.04026845637586" y="0" width="53.557046979865774" height="8" fill="#f34b7d"/>
-                                        <rect mask="url(#languages-bar)" x="239.59731543624164" y="0" width="42.28187919463087" height="8" fill="#3178c6"/>
-                                        <rect mask="url(#languages-bar)" x="281.8791946308725" y="0" width="39.46308724832215" height="8" fill="#00add8"/>
-                                        <rect mask="url(#languages-bar)" x="321.3422818791946" y="0" width="33.8255033557047" height="8" fill="#dea584"/>
-                                        <rect mask="url(#languages-bar)" x="355.1677852348993" y="0" width="31.006711409395976" height="8" fill="#f1e05a"/>
-                                        <rect mask="url(#languages-bar)" x="386.1744966442953" y="0" width="16.91275167785235" height="8" fill="#555555"/>
-                                        <rect mask="url(#languages-bar)" x="403.0872483221477" y="0" width="8.456375838926174" height="8" fill="#701516"/>
-                                        <rect mask="url(#languages-bar)" x="411.54362416107386" y="0" width="8.456375838926174" height="8" fill="#a97bff"/>
+                                        <rect mask="url(#languages-bar)" x="0" y="0" width="123.2" height="8" fill="#b07219"/>
+                                        <rect mask="url(#languages-bar)" x="123.2" y="0" width="64.39999999999999" height="8" fill="#3572a5"/>
+                                        <rect mask="url(#languages-bar)" x="187.6" y="0" width="53.2" height="8" fill="#f34b7d"/>
+                                        <rect mask="url(#languages-bar)" x="240.8" y="0" width="42" height="8" fill="#3178c6"/>
+                                        <rect mask="url(#languages-bar)" x="282.8" y="0" width="39.2" height="8" fill="#00add8"/>
+                                        <rect mask="url(#languages-bar)" x="322" y="0" width="33.6" height="8" fill="#dea584"/>
+                                        <rect mask="url(#languages-bar)" x="355.6" y="0" width="30.8" height="8" fill="#f1e05a"/>
+                                        <rect mask="url(#languages-bar)" x="386.40000000000003" y="0" width="16.8" height="8" fill="#555555"/>
+                                        <rect mask="url(#languages-bar)" x="403.20000000000005" y="0" width="8.4" height="8" fill="#701516"/>
+                                        <rect mask="url(#languages-bar)" x="411.6" y="0" width="8.4" height="8" fill="#a97bff"/>
                                     </svg>
                                 </div>
                                 <div class="row">
@@ -54,7 +54,7 @@
                                                 Java
                                             </div>
                                             <small>
-                                                <div>27.16%</div>
+                                                <div>26.99%</div>
                                                 <div>44★</div>
                                             </small>
                                         </div>
@@ -66,7 +66,7 @@
                                                 C++
                                             </div>
                                             <small>
-                                                <div>11.73%</div>
+                                                <div>11.66%</div>
                                                 <div>19★</div>
                                             </small>
                                         </div>
@@ -78,7 +78,7 @@
                                                 Go
                                             </div>
                                             <small>
-                                                <div>8.64%</div>
+                                                <div>8.59%</div>
                                                 <div>14★</div>
                                             </small>
                                         </div>
@@ -90,7 +90,7 @@
                                                 JavaScript
                                             </div>
                                             <small>
-                                                <div>6.79%</div>
+                                                <div>6.75%</div>
                                                 <div>11★</div>
                                             </small>
                                         </div>
@@ -102,7 +102,7 @@
                                                 Ruby
                                             </div>
                                             <small>
-                                                <div>1.85%</div>
+                                                <div>1.84%</div>
                                                 <div>3★</div>
                                             </small>
                                         </div>
@@ -116,8 +116,8 @@
                                                 Python
                                             </div>
                                             <small>
-                                                <div>13.58%</div>
-                                                <div>22★</div>
+                                                <div>14.11%</div>
+                                                <div>23★</div>
                                             </small>
                                         </div>
                                         <div class="field language details">
@@ -128,7 +128,7 @@
                                                 TypeScript
                                             </div>
                                             <small>
-                                                <div>9.26%</div>
+                                                <div>9.2%</div>
                                                 <div>15★</div>
                                             </small>
                                         </div>
@@ -140,7 +140,7 @@
                                                 Rust
                                             </div>
                                             <small>
-                                                <div>7.41%</div>
+                                                <div>7.36%</div>
                                                 <div>12★</div>
                                             </small>
                                         </div>
@@ -152,7 +152,7 @@
                                                 C
                                             </div>
                                             <small>
-                                                <div>3.7%</div>
+                                                <div>3.68%</div>
                                                 <div>6★</div>
                                             </small>
                                         </div>
@@ -164,7 +164,7 @@
                                                 Kotlin
                                             </div>
                                             <small>
-                                                <div>1.85%</div>
+                                                <div>1.84%</div>
                                                 <div>3★</div>
                                             </small>
                                         </div>
@@ -181,7 +181,7 @@
                                 </svg>
                                 Middleware
                             </h2>
-                            <div class="count">141 repositories</div>
+                            <div class="count">142 repositories</div>
                             <div class="description">中间件</div>
                             <div class="languages">
                                 <div class="row">
@@ -190,16 +190,16 @@
                                             <rect x="0" y="0" width="420" height="8" fill="white" rx="5"/>
                                         </mask>
                                         <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                                        <rect mask="url(#languages-bar)" x="0" y="0" width="112" height="8" fill="#b07219"/>
-                                        <rect mask="url(#languages-bar)" x="112" y="0" width="99.55555555555556" height="8" fill="#00add8"/>
-                                        <rect mask="url(#languages-bar)" x="211.55555555555557" y="0" width="56" height="8" fill="#dea584"/>
-                                        <rect mask="url(#languages-bar)" x="267.55555555555554" y="0" width="56" height="8" fill="#555555"/>
-                                        <rect mask="url(#languages-bar)" x="323.55555555555554" y="0" width="43.55555555555556" height="8" fill="#f34b7d"/>
-                                        <rect mask="url(#languages-bar)" x="367.11111111111114" y="0" width="28" height="8" fill="#3178c6"/>
-                                        <rect mask="url(#languages-bar)" x="395.11111111111114" y="0" width="15.555555555555555" height="8" fill="#3572a5"/>
-                                        <rect mask="url(#languages-bar)" x="410.6666666666667" y="0" width="3.111111111111111" height="8" fill="#f1e05a"/>
-                                        <rect mask="url(#languages-bar)" x="413.7777777777778" y="0" width="3.111111111111111" height="8" fill="#701516"/>
-                                        <rect mask="url(#languages-bar)" x="416.8888888888889" y="0" width="3.111111111111111" height="8" fill="#f05138"/>
+                                        <rect mask="url(#languages-bar)" x="0" y="0" width="111.17647058823529" height="8" fill="#b07219"/>
+                                        <rect mask="url(#languages-bar)" x="111.17647058823529" y="0" width="98.82352941176471" height="8" fill="#00add8"/>
+                                        <rect mask="url(#languages-bar)" x="210" y="0" width="55.588235294117645" height="8" fill="#dea584"/>
+                                        <rect mask="url(#languages-bar)" x="265.5882352941176" y="0" width="55.588235294117645" height="8" fill="#555555"/>
+                                        <rect mask="url(#languages-bar)" x="321.17647058823525" y="0" width="43.23529411764706" height="8" fill="#f34b7d"/>
+                                        <rect mask="url(#languages-bar)" x="364.4117647058823" y="0" width="27.794117647058822" height="8" fill="#3178c6"/>
+                                        <rect mask="url(#languages-bar)" x="392.20588235294116" y="0" width="18.529411764705884" height="8" fill="#3572a5"/>
+                                        <rect mask="url(#languages-bar)" x="410.735294117647" y="0" width="3.088235294117647" height="8" fill="#f1e05a"/>
+                                        <rect mask="url(#languages-bar)" x="413.82352941176464" y="0" width="3.088235294117647" height="8" fill="#701516"/>
+                                        <rect mask="url(#languages-bar)" x="416.91176470588226" y="0" width="3.088235294117647" height="8" fill="#f05138"/>
                                     </svg>
                                 </div>
                                 <div class="row">
@@ -212,7 +212,7 @@
                                                 Java
                                             </div>
                                             <small>
-                                                <div>25.53%</div>
+                                                <div>25.35%</div>
                                                 <div>36★</div>
                                             </small>
                                         </div>
@@ -224,7 +224,7 @@
                                                 Rust
                                             </div>
                                             <small>
-                                                <div>12.77%</div>
+                                                <div>12.68%</div>
                                                 <div>18★</div>
                                             </small>
                                         </div>
@@ -236,7 +236,7 @@
                                                 C++
                                             </div>
                                             <small>
-                                                <div>9.93%</div>
+                                                <div>9.86%</div>
                                                 <div>14★</div>
                                             </small>
                                         </div>
@@ -248,8 +248,8 @@
                                                 Python
                                             </div>
                                             <small>
-                                                <div>3.55%</div>
-                                                <div>5★</div>
+                                                <div>4.23%</div>
+                                                <div>6★</div>
                                             </small>
                                         </div>
                                         <div class="field language details">
@@ -260,7 +260,7 @@
                                                 Ruby
                                             </div>
                                             <small>
-                                                <div>0.71%</div>
+                                                <div>0.7%</div>
                                                 <div>1★</div>
                                             </small>
                                         </div>
@@ -274,7 +274,7 @@
                                                 Go
                                             </div>
                                             <small>
-                                                <div>22.7%</div>
+                                                <div>22.54%</div>
                                                 <div>32★</div>
                                             </small>
                                         </div>
@@ -286,7 +286,7 @@
                                                 C
                                             </div>
                                             <small>
-                                                <div>12.77%</div>
+                                                <div>12.68%</div>
                                                 <div>18★</div>
                                             </small>
                                         </div>
@@ -298,7 +298,7 @@
                                                 TypeScript
                                             </div>
                                             <small>
-                                                <div>6.38%</div>
+                                                <div>6.34%</div>
                                                 <div>9★</div>
                                             </small>
                                         </div>
@@ -310,7 +310,7 @@
                                                 JavaScript
                                             </div>
                                             <small>
-                                                <div>0.71%</div>
+                                                <div>0.7%</div>
                                                 <div>1★</div>
                                             </small>
                                         </div>
@@ -322,7 +322,7 @@
                                                 Swift
                                             </div>
                                             <small>
-                                                <div>0.71%</div>
+                                                <div>0.7%</div>
                                                 <div>1★</div>
                                             </small>
                                         </div>
