@@ -181,7 +181,7 @@
                                 </svg>
                                 Middleware
                             </h2>
-                            <div class="count">148 repositories</div>
+                            <div class="count">149 repositories</div>
                             <div class="description">中间件</div>
                             <div class="languages">
                                 <div class="row">
@@ -212,7 +212,7 @@
                                                 Java
                                             </div>
                                             <small>
-                                                <div>25%</div>
+                                                <div>24.83%</div>
                                                 <div>37★</div>
                                             </small>
                                         </div>
@@ -224,7 +224,7 @@
                                                 C
                                             </div>
                                             <small>
-                                                <div>13.51%</div>
+                                                <div>13.42%</div>
                                                 <div>20★</div>
                                             </small>
                                         </div>
@@ -236,7 +236,7 @@
                                                 C++
                                             </div>
                                             <small>
-                                                <div>9.46%</div>
+                                                <div>9.4%</div>
                                                 <div>14★</div>
                                             </small>
                                         </div>
@@ -248,7 +248,7 @@
                                                 Python
                                             </div>
                                             <small>
-                                                <div>4.73%</div>
+                                                <div>4.7%</div>
                                                 <div>7★</div>
                                             </small>
                                         </div>
@@ -260,7 +260,7 @@
                                                 Ruby
                                             </div>
                                             <small>
-                                                <div>0.68%</div>
+                                                <div>0.67%</div>
                                                 <div>1★</div>
                                             </small>
                                         </div>
@@ -274,7 +274,7 @@
                                                 Go
                                             </div>
                                             <small>
-                                                <div>22.97%</div>
+                                                <div>22.82%</div>
                                                 <div>34★</div>
                                             </small>
                                         </div>
@@ -286,7 +286,7 @@
                                                 Rust
                                             </div>
                                             <small>
-                                                <div>12.16%</div>
+                                                <div>12.08%</div>
                                                 <div>18★</div>
                                             </small>
                                         </div>
@@ -298,7 +298,7 @@
                                                 TypeScript
                                             </div>
                                             <small>
-                                                <div>6.08%</div>
+                                                <div>6.04%</div>
                                                 <div>9★</div>
                                             </small>
                                         </div>
@@ -310,7 +310,7 @@
                                                 JavaScript
                                             </div>
                                             <small>
-                                                <div>0.68%</div>
+                                                <div>0.67%</div>
                                                 <div>1★</div>
                                             </small>
                                         </div>
@@ -322,7 +322,7 @@
                                                 Swift
                                             </div>
                                             <small>
-                                                <div>0.68%</div>
+                                                <div>0.67%</div>
                                                 <div>1★</div>
                                             </small>
                                         </div>
